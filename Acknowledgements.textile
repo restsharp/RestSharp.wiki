@@ -25,3 +25,5 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Hristo Deshev":http://twitter.com/hdeshev
 * "Aaron Stannard":http://aaronstannard.com
 * "Ben Godfrey":http://twitter.com/afternoon
+* "Nic Strong":http://twitter.com/nicstrong
+* "Prabir Shrestha":http://twitter.com/prabirshrestha
