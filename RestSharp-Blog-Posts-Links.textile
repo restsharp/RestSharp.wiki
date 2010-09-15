@@ -1,0 +1,8 @@
+"Michael Stum":http://twitter.com/mstum - "Using RestSharp to consume RESTful Web Services":http://www.stum.de/2009/12/22/using-restsharp-to-consume-restful-web-services/ (Dec 09)
+
+"John Sheehan":http://twitter.com/johnsheehan - "RestSharp":http://john-sheehan.com/blog/restsharp/ (Nov 09)
+
+"John Sheehan":http://twitter.com/johnsheehan - "Using Web Service APIs in Your Apps (Twin Cities .NET User Group Talk Video)":http://john-sheehan.com/blog/using-web-service-apis-in-your-apps-video/ (Nov 09)
+
+h3. Official Blog
+"http://restsharp.org":http://restsharp.org
