@@ -95,6 +95,49 @@ p. When searching data for a matching element, the default JSON deserializer wil
 # Property name with underscores added (e.g. ProductId -> Product_Id)
 # Lower-cased version of "underscored" name (e.g. Product_id -> product_id)
 
+h3. List/Dictionary Handling
+
+h4. XmlDeserializer
+
+p. Two different types of lists are handled: parentless (inline) and regular (nested). For instance, *both* of the following XML structures
+
+bc.. <?xml version="1.0" encoding="utf-8" ?>
+<InlineListSample>
+	<image src="1.gif">value1</image>
+	<image src="2.gif">value2</image>
+	<image src="3.gif">value3</image>
+	<image src="4.gif">value4</image>
+</InlineListSample>
+
+<?xml version="1.0" encoding="utf-8" ?>
+<NestedListSample>
+	<images>
+		<image src="1.gif">value1</image>
+		<image src="2.gif">value2</image>
+		<image src="3.gif">value3</image>
+		<image src="4.gif">value4</image>
+	</images>
+</NestedListSample>
+
+p. Will map to the following C# schema:
+
+bc.. 	public class ListSample
+	{
+		public List<Image> Images { get; set; }
+	}
+
+	public class Image
+	{
+		public string Src { get; set; }
+		public string Value { get; set; }
+	}
+
+p. If by chance both element structures existed in the same document at the relevant point in the hierarchy, parented/nested/regular lists take priority.
+
+h4. JsonDeserializer
+
+p. Handled by JSON.NET :)
+
 h3. Date Handling
 
 h4. XmlDeserializer
