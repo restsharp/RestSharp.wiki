@@ -14,7 +14,7 @@ public class TwilioApi {
         _secretKey = secretKey
     }
 
-    public T Execute<T>(RestRequest request) where T : class, new()
+    public T Execute<T>(RestRequest request) where T : new()
     {
         var client = new RestClient();
         client.BaseUrl = BaseUrl;
