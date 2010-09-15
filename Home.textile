@@ -1,6 +1,6 @@
 <h1>Contents</h1>
 - [[Getting Started]]
-- Recommended Usage
+- [[Recommended Usage]]
 - Configuration Options
 - Deserialization
 - Authenticators
