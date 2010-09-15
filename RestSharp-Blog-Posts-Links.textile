@@ -1,3 +1,5 @@
+"Wayne Douglas":http://twitter.com/wayne_douglas - "Using Restsharp to access the iTunes Search API":http://iwayneo.blogspot.com/2010/08/using-restsharp-to-access-itunes-search.html
+
 "Aaron Stannard":http://twitter.com/MarketingNinja - "How to Query a User's del.icio.us Feed with RestSharp":http://www.aaronstannard.com/post/2010/06/14/How-to-Parse-a-Users-Delicious-Feed-with-RestSharp.aspx
 
 "Aaron Stannard":http://twitter.com/MarketingNinja - "Discussion: How to Use RestSharp / Hammock to Automatically Parse the YouTube Response Format into POCO Objects":http://www.aaronstannard.com/post/2010/06/08/RestSharp-Hammock-Parse-YouTube.aspx#comment
