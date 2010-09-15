@@ -4,6 +4,8 @@ Multipart form uploading lifted from JP Toto's project (http://github.com/jptoto
 
 Some extension methods lifted from SubSonic (http://github.com/subsonic), which is licensed under New BSD.
 
+CompressAttribute in TestServer is lifted from The Grubbsian: http://www.thegrubbsian.com/2009/05/02/easy-compression-with-aspnet-mvc/
+
 h2. Thank Yous
 
 The following people have helped shape RestSharp with their contributions and feedback: 
