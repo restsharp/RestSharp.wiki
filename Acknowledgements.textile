@@ -6,6 +6,8 @@ Some extension methods lifted from SubSonic (http://github.com/subsonic), which 
 
 CompressAttribute in TestServer is lifted from The Grubbsian: http://www.thegrubbsian.com/2009/05/02/easy-compression-with-aspnet-mvc/
 
+MonoHttp Folder (HttpUtility, HttpEncoder, Helpers) taken from Mono, licensed under MIT.
+
 h2. Thank Yous
 
 The following people have helped shape RestSharp with their contributions and feedback: 
