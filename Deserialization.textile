@@ -117,7 +117,7 @@ p. If your request does not specify a date format via RestRequest.DataFormat Res
 
 p. The JsonSerializer supports the following JSON date styles by default. These are ignored if you specify RestRequest.DateFormat.
 
-* ISO - @{"Value":"1910-09-25T09:30:25Z"} @
+* ISO - @{"Value":"1910-09-25T09:30:25Z"}@
 * Javascript Date Objects - @{"Value":new Date(-1870352975000)}@
 * JSON.NET Default format - @"StartDate": "\/Date(1253862361000-0700)\/"@
 
