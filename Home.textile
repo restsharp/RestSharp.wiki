@@ -1,9 +1,7 @@
 <h1>Contents</h1>
 - [[Getting Started]]
 - [[Recommended Usage]]
-- Configuration Options
 - [[Deserialization]]
 - [[Authenticators]]
-- Parameter Validation
 - [[T4 Helper]]
 - [[Acknowledgements]] 
