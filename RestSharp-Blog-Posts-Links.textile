@@ -1,3 +1,5 @@
+"Damian Karzon":http://twitter.com/d1k_is - "Dropbox API, RestSharp and C# Part 2: The Revenge!":http://dkdevelopment.net/2010/05/25/dropbox-api-restsharp-and-c-part-2-the-revenge/
+
 "Damian Karzon":http://twitter.com/d1k_is - "Dropbox API and RestSharp for a C# developer":http://dkdevelopment.net/2010/05/18/dropbox-api-and-restsharp-for-a-c-developer/
 
 "Damian Karzon":http://twitter.com/d1k_is - "Smack my BitSharp!":http://dkdevelopment.net/2010/04/29/smack-my-bitsharp/
