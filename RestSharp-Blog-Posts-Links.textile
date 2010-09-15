@@ -1,3 +1,7 @@
+"Aaron Stannard":http://twitter.com/MarketingNinja - "How to Query a User's del.icio.us Feed with RestSharp":http://www.aaronstannard.com/post/2010/06/14/How-to-Parse-a-Users-Delicious-Feed-with-RestSharp.aspx
+
+"Aaron Stannard":http://twitter.com/MarketingNinja - "Discussion: How to Use RestSharp / Hammock to Automatically Parse the YouTube Response Format into POCO Objects":http://www.aaronstannard.com/post/2010/06/08/RestSharp-Hammock-Parse-YouTube.aspx#comment
+
 "Damian Karzon":http://twitter.com/d1k_is - "Dropbox API, RestSharp and C# Part 2: The Revenge!":http://dkdevelopment.net/2010/05/25/dropbox-api-restsharp-and-c-part-2-the-revenge/
 
 "Damian Karzon":http://twitter.com/d1k_is - "Dropbox API and RestSharp for a C# developer":http://dkdevelopment.net/2010/05/18/dropbox-api-and-restsharp-for-a-c-developer/
