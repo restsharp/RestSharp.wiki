@@ -5,7 +5,7 @@ h2. Prerequisites
 Install T4Toolbox from "http://t4toolbox.codeplex.com/":http://t4toolbox.codeplex.com/
 
 h2. Instructions
-# Place T4Helper.tt and T4Toolbox.tt in folder within your project
+# Place T4Helper.tt and T4Toolbox.tt in a folder within your project
 # Select T4Toolbox.tt, go to the file Properties and clear out 'Custom Tool'
 # Create an .rs file with sample XML for the class you want to generate
 # Save this file to generate .cs file(s) or right click and select 'Run Custom Tool'
