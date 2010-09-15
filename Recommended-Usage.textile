@@ -19,7 +19,8 @@ public class TwilioApi {
         client.BaseUrl = BaseUrl;
         client.Authenticator = new HttpBasicAuthenticator(_accountSid, _secretKey);
         request.AddParameter("AccountSid", _accountSid, ParameterType.UrlSegment); // used on every request
-        return client.Execute<T>(request);
+        var response = client.Execute<T>(request);
+        return response.Data;
     }
 
 }
