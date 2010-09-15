@@ -132,7 +132,7 @@ p. You can write your own deserializers to handle content. The steps are as foll
 # Create a class and implement IDeserializer
 # Register a handler and associated content type using RestClient.AddHandler(contentType, IDeserializer). If the content type is already registered, it will be overridden by your specified handler. You can remove all registered handlers by calling RestClient.ClearHandlers() or just one by calling RestClient.RemoveHandler(contentType).
 
-h4. Overriding the default 
+h4. Overriding the default serializers
 
 p. When making requests with XML or JSON request bodies, you can specify your own implementation of ISerializer to use.
 
