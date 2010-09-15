@@ -1,3 +1,5 @@
+"Smack my BitSharp!":http://dkdevelopment.net/2010/04/29/smack-my-bitsharp/
+
 "How the Async support in RestSharp can help with Report Generation":http://www.stum.de/2010/04/20/how-the-async-support-in-restsharp-can-help-with-report-generation/
 
 "Google Weather API with RestSharp":http://lukencode.com/2010/04/14/google-weather-api-with-restsharp/
