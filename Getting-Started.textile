@@ -13,4 +13,5 @@ RestResponse response = client.Execute(request);
 p. RestResponse all of the information returned from the remote server. You have access to the headers, content, HTTP status and more. *It is recommended that you use the generic version Execute<T> to automatically deserialize the response into .NET classes. See [[Recommended Usage]] for an example.*
 
 h3. Note about error handling
+
 p. If there is a network transport error (network is done, failed DNS lookup, etc), RestResponse.Status will be set to ResponseStatus.Error, otherwise it will be ResponseStatus.Completed. If an API returns a 404, ResponseStatus will still be Completed. If you need access to the HTTP status code returned you will find it at RestResponse.StatusCode. The Status property is an indicator of completion independent of the API error handling.
