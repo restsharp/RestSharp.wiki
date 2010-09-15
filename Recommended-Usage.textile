@@ -14,7 +14,8 @@ public class TwilioApi {
         _secretKey = secretKey
     }
 
-    public T Execute<T>(RestRequest request) {
+    public T Execute<T>(RestRequest request) where T : class, new()
+    {
         var client = new RestClient();
         client.BaseUrl = BaseUrl;
         client.Authenticator = new HttpBasicAuthenticator(_accountSid, _secretKey);
