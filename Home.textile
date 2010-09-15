@@ -2,8 +2,8 @@
 - [[Getting Started]]
 - [[Recommended Usage]]
 - Configuration Options
-- Deserialization
-- Authenticators
+- [[Deserialization]]
+- [[Authenticators]]
 - Parameter Validation
 - [[T4 Helper]]
 - [[Acknowledgements]] 
