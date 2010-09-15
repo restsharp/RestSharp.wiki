@@ -5,3 +5,4 @@
 - Deserialization
 - Authenticators
 - Parameter Validation
+- Using the T4 Helper
