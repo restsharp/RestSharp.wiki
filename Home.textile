@@ -5,3 +5,9 @@
 - [[Authenticators]]
 - [[T4 Helper]]
 - [[Acknowledgements]] 
+
+<h1>Contribution Submission Guidelines</h1>
+
+[[Submission Guidelines]]
+
+Follow these guidelines to significantly enhance the likelihood your patch is accepted.
