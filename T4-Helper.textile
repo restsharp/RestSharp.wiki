@@ -2,7 +2,7 @@ RestSharp includes a T4 helper script to generate POCOs from XML documents. The 
 
 h2. Prerequisites
 
-Install T4Toolbox from http://t4toolbox.codeplex.com/
+Install T4Toolbox from "http://t4toolbox.codeplex.com/":http://t4toolbox.codeplex.com/
 
 h2. Instructions
 # Place T4Helper.tt and T4Toolbox.tt in folder within your project
