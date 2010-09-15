@@ -1,5 +1,5 @@
 <h1>Contents</h1>
-- Getting Started
+- [[Getting Started]]
 - Recommended Usage
 - Configuration Options
 - Deserialization
