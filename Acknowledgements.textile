@@ -27,3 +27,4 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Ben Godfrey":http://twitter.com/afternoon
 * "Nic Strong":http://twitter.com/nicstrong
 * "Prabir Shrestha":http://twitter.com/prabirshrestha
+* "Luke Lowrey":http://twitter.com/lukencode
