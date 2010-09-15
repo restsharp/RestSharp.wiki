@@ -14,3 +14,4 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Joshua Ewer":http://twitter.com/mstum
 * "JP Toto":http://twitter.com/jptoto
 * "Brian Grinstead":http://briangrinstead.com
+* "Matthew M.":http://twitter.com/CSharpByDesign
