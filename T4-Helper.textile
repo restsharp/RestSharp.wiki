@@ -1,4 +1,4 @@
-RestSharp includes a T4 helper script to generate POCOs from XML documents. The generated POCOs can be used as return types when calling RestClient.Execute<T>(); Replace T with the name of the generated type.
+RestSharp includes a T4 helper script to generate POCOs from XML documents. The generated POCOs can be used as return types when calling RestClient.Execute&lt;T&gt;(); Replace T with the name of the generated type.
 
 h2. Prerequisites
 
