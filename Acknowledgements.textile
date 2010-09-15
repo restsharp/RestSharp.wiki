@@ -19,3 +19,4 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Brian Grinstead":http://briangrinstead.com
 * "Matthew M.":http://twitter.com/CSharpByDesign
 * "Hristo Deshev":http://twitter.com/hdeshev
+* "Aaron Stannard":http://aaronstannard.com
