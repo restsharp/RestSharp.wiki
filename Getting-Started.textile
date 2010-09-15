@@ -1,27 +1,15 @@
-<h1>Very incomplete....work in progress</h1>
+<h1>Basic Usage</h1>
+If you only have a small number of one-off requests to make to an API, you can use RestSharp like so:
 
-<h3>Requirements</h3>
-RestSharp requires .NET 3.5 or higher.
-
-<h3>Simple Example</h3>
-<pre>
-var client = new RestClient();
-client.Authenticator = new HttpBasicAuthenticator("user", "pass");
+bc.. var client = new RestClient();
+client.BaseUrl = "http://twitter.com";
+client.Authenticator = new HttpBasicAuthenticator("username", "password");
 
 var request = new RestRequest();
-request.Verb = Method.GET; // GET is default, so this line is optional
-request.BaseUrl = "http://twitter.com";
-request.Action = "statuses/friends_timeline.xml"; 
+request.Resource = "statuses/friends_timeline.xml";
 
-// by default, RestSharp will try to automatically 
-// sniff content type returned, so this line is optional
-request.ResponseType = ResponseType.Xml;
+RestResponse response = client.Execute(request);
 
-var statuses = client.Request<Statuses>(request);
-// Statuses is a poco that maps to the returned XML schema
-</pre>
+p. RestResponse all of the information returned from the remote server. You have access to the headers, content, HTTP status and more. It is recommended that you use the generic version Execute<T> to automatically deserialize the response into .NET classes. See [[Recommended Usage]] for an example.
 
-<h3>Nice things</h3>
-1. If you don't specify a ResponseType, RestSharp will check the content type returned an automatically select the right deserializer (JSON or XML)
-
-<h3>Automatic name matching</h3>
+p. If there is a network transport error, RestResponse.Status will be set to ResponseStatus.Error, otherwise it will be ResponseStatus.Completed. If an API returns a 404, ResponseStatus will still be Completed. If you need access to the HTTP status code returned you will find it at RestResponse.StatusCode. The Status property is an indicator of completion independent of the API error handling.
