@@ -1,0 +1,27 @@
+<h1>Very incomplete....work in progress</h1>
+
+<h3>Requirements</h3>
+RestSharp requires .NET 3.5 or higher.
+
+<h3>Simple Example</h3>
+<pre>
+var client = new RestClient();
+client.Authenticator = new HttpBasicAuthenticator("user", "pass");
+
+var request = new RestRequest();
+request.Verb = Method.GET; // GET is default, so this line is optional
+request.BaseUrl = "http://twitter.com";
+request.Action = "statuses/friends_timeline.xml"; 
+
+// by default, RestSharp will try to automatically 
+// sniff content type returned, so this line is optional
+request.ResponseType = ResponseType.Xml;
+
+var statuses = client.Request<Statuses>(request);
+// Statuses is a poco that maps to the returned XML schema
+</pre>
+
+<h3>Nice things</h3>
+1. If you don't specify a ResponseType, RestSharp will check the content type returned an automatically select the right deserializer (JSON or XML)
+
+<h3>Automatic name matching</h3>
