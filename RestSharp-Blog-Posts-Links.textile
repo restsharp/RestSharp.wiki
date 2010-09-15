@@ -1,5 +1,7 @@
 "Google Weather API with RestSharp":http://lukencode.com/2010/04/14/google-weather-api-with-restsharp/
 
+"Herding Code 76: John Sheehan on RestSharp":http://herdingcode.com/?p=244
+
 "Michael Stum":http://twitter.com/mstum - "Using RestSharp to consume RESTful Web Services":http://www.stum.de/2009/12/22/using-restsharp-to-consume-restful-web-services/ (Dec 09)
 
 "John Sheehan":http://twitter.com/johnsheehan - "RestSharp":http://john-sheehan.com/blog/restsharp/ (Nov 09)
