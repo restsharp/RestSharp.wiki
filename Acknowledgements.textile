@@ -10,10 +10,10 @@ h2. Thank Yous
 
 The following people have helped shape RestSharp with their contributions and feedback: 
 
-* "Daniel Crenna":http://dimebrain.com
+* "Darrel Miller":http://twitter.com/darrelmiller
 * "J Wynia":http://twitter.com/jwynia
 * "Michael Stum":http://twitter.com/mstum
-* "Joshua Ewer":http://twitter.com/mstum
+* "Joshua Ewer":http://twitter.com/swingsetacid
 * "JP Toto":http://twitter.com/jptoto
 * "Brian Grinstead":http://briangrinstead.com
 * "Matthew M.":http://twitter.com/CSharpByDesign
