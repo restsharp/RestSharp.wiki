@@ -1,0 +1,16 @@
+h2. Source Code
+
+Multipart form uploading lifted from JP Toto's project (http://github.com/jptoto/multipart_form_poster) based on Brian Grinstead's blog post (http://www.briangrinstead.com/blog/multipart-form-post-in-c) which is licensed under MIT and used with permission.
+
+Some extension methods lifted from SubSonic (http://github.com/subsonic), which is licensed under New BSD.
+
+h2. Thank Yous
+
+The following people have helped shape RestSharp with their contributions and feedback: 
+
+* "Daniel Crenna":http://dimebrain.com
+* "J Wynia":http://twitter.com/jwynia
+* "Michael Stum":http://twitter.com/mstum
+* "Joshua Ewer":http://twitter.com/mstum
+* "JP Toto":http://twitter.com/jptoto
+* "Brian Grinstead":http://briangrinstead.com
