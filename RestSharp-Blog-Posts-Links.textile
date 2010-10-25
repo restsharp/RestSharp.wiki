@@ -1,3 +1,5 @@
+"Stu Grassie":http://twitter.com/stugrassie - "Let's build an API library for GitHub":http://temporalcohesion.co.uk/2010/10/25/lets-write-an-api-library-for-github/
+
 "Wayne Douglas":http://twitter.com/wayne_douglas - "Using Restsharp to access the iTunes Search API":http://iwayneo.blogspot.com/2010/08/using-restsharp-to-access-itunes-search.html
 
 "Aaron Stannard":http://twitter.com/MarketingNinja - "How to Query a User's del.icio.us Feed with RestSharp":http://www.aaronstannard.com/post/2010/06/14/How-to-Parse-a-Users-Delicious-Feed-with-RestSharp.aspx
