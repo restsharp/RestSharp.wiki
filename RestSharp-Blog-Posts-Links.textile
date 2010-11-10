@@ -1,5 +1,7 @@
 "Marcus Kimpenhaus":http://twitter.com/kimpenhaus = "From RestSharp to Wcf and back [with Dictionaries]":http://blog.marcus-kimpenhaus.de/2010/11/09/from-restsharp-to-wcf-and-back-with-dictionaries/
 
+"Stu Grassie":http://twitter.com/stugrassie - "Github C# API: Handling the response with RestSharp":http://temporalcohesion.co.uk/2010/11/01/github-c-api-handling-the-response-with-restsharp/
+
 "Stu Grassie":http://twitter.com/stugrassie - "Let's build an API library for GitHub":http://temporalcohesion.co.uk/2010/10/25/lets-write-an-api-library-for-github/
 
 "Wayne Douglas":http://twitter.com/wayne_douglas - "Using Restsharp to access the iTunes Search API":http://iwayneo.blogspot.com/2010/08/using-restsharp-to-access-itunes-search.html
