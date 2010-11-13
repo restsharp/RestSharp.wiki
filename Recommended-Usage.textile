@@ -11,7 +11,7 @@ public class TwilioApi {
 
     public TwilioApi(string accountSid, string secretKey) {
         _accountSid = accountSid;
-        _secretKey = secretKey
+        _secretKey = secretKey;
     }
 
     public T Execute<T>(RestRequest request) where T : new()
