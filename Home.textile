@@ -1,13 +1,12 @@
 <h1>Contents</h1>
-- [[Getting Started]]
-- [[Recommended Usage]]
-- [[Deserialization]]
-- [[Authenticators]]
-- [[T4 Helper]]
-- [[Acknowledgements]] 
+* [[Getting Started]]
+* [[Recommended Usage]]
+* [[Deserialization]]
+* [[Authenticators]]
+* [[T4 Helper]]
+* [[Acknowledgements]]
+* [[RestSharp Blog Posts and Links]]
+* [[Future Features Under Consideration]]
 
-<h1>Contribution Submission Guidelines</h1>
-
-[[Submission Guidelines]]
-
-Follow these guidelines to significantly enhance the likelihood your patch is accepted.
+<h1>Contribution Submission Guidelines</h1>  
+Follow the [[Submission Guidelines]] to significantly enhance the likelihood your patch is accepted.
