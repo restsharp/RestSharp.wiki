@@ -1,21 +1,25 @@
-<h2>Have a feature idea to discuss or running into an issue while using RestSharp?   
+<h1>Contents</h1>
+<h2>Have a feature idea to discuss or running into an issue while using RestSharp?<br />
 Start at the [[Google Group|http://groups.google.com/group/restsharp]]</h2>
 
 <h1>Contribution Submission Guidelines</h1>  
-Follow the [[Submission Guidelines]] to significantly enhance the likelihood your patch is accepted.
-
-<h1>Releases</h1>
-* Release 1 "100 Continue" - TBD
-* Release 2 "200 OK" - TBD
+Follow the [[Submission Guidelines]] to significantly enhance the likelihood your pull request is accepted.
 
 <h1>Docs</h1>
+
 * [[Getting Started]]
 * [[Recommended Usage]]
 * [[Deserialization]]
 * [[Authenticators]]
 * [[ParameterTypes for RestRequest]]
 
+<h1>Releases</h1>
+
+* Release 1 "100 Continue" - TBD
+* Release 2 "200 OK" - TBD
+
 <h1>Miscellany</h1>
+
 * [[Acknowledgements]]
 * [[RestSharp Blog Posts and Links]]
 * [[Future Features Under Consideration]]
