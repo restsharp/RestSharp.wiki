@@ -30,5 +30,4 @@
 
 "John Sheehan":http://twitter.com/johnsheehan - "Using Web Service APIs in Your Apps (Twin Cities .NET User Group Talk Video)":http://john-sheehan.com/blog/using-web-service-apis-in-your-apps-video/ (Nov 09)
 
-h3. Official Blog
-"http://restsharp.org":http://restsharp.org
+h3. "Visit the official RestSharp Blog":http://restsharp.org
