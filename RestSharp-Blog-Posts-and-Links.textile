@@ -1,3 +1,7 @@
+h3. "Visit the official RestSharp Blog":http://restsharp.org
+
+p. Thanks to everyone who's written about RestSharp!
+
 "Marcus Kimpenhaus":http://twitter.com/kimpenhaus = "From RestSharp to Wcf and back [with Dictionaries]":http://blog.marcus-kimpenhaus.de/2010/11/09/from-restsharp-to-wcf-and-back-with-dictionaries/
 
 "Stu Grassie":http://twitter.com/stugrassie - "Github C# API: Handling the response with RestSharp":http://temporalcohesion.co.uk/2010/11/01/github-c-api-handling-the-response-with-restsharp/
@@ -30,4 +34,3 @@
 
 "John Sheehan":http://twitter.com/johnsheehan - "Using Web Service APIs in Your Apps (Twin Cities .NET User Group Talk Video)":http://john-sheehan.com/blog/using-web-service-apis-in-your-apps-video/ (Nov 09)
 
-h3. "Visit the official RestSharp Blog":http://restsharp.org
