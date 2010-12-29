@@ -1,4 +1,4 @@
-<h1>Have a feature idea to discuss or running into an issue while using RestSharp? Start at the [[Google Group|http://groups.google.com/group/restsharp]]</h1>
+<h2>Have a feature idea to discuss or running into an issue while using RestSharp? Start at the [[Google Group|http://groups.google.com/group/restsharp]]</h2>
 
 <h1>Contribution Submission Guidelines</h1>  
 Follow the [[Submission Guidelines]] to significantly enhance the likelihood your patch is accepted.
