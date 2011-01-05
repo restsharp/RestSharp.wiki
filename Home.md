@@ -15,8 +15,8 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 
 <h1>Releases</h1>
 
-* Release 1 "100 Continue" - TBD
-* Release 2 "200 OK" - TBD
+* Release 100.0 "100 Continue" - January 4, 2011
+* Release "200 OK" - TBD
 
 <h1>Miscellany</h1>
 
