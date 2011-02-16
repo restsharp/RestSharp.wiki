@@ -2,7 +2,9 @@ h3. "Visit the official RestSharp Blog":http://restsharp.org
 
 p. Thanks to everyone who's written about RestSharp!
 
-"Marcus Kimpenhaus":http://twitter.com/kimpenhaus = "From RestSharp to Wcf and back [with Dictionaries]":http://blog.marcus-kimpenhaus.de/2010/11/09/from-restsharp-to-wcf-and-back-with-dictionaries/
+"Kevin McMahon":http://twitter.com/klmcmahon - "MonoTouch: Dropbox via DropNet, JSON.Net and RestSharp":http://blog.kevfoo.com/index.php/2010/11/monotouch-dropbox-via-dropnet-json-net-and-restsharp/
+
+"Marcus Kimpenhaus":http://twitter.com/kimpenhaus - "From RestSharp to Wcf and back [with Dictionaries]":http://blog.marcus-kimpenhaus.de/2010/11/09/from-restsharp-to-wcf-and-back-with-dictionaries/
 
 "Stu Grassie":http://twitter.com/stugrassie - "Github C# API: Handling the response with RestSharp":http://temporalcohesion.co.uk/2010/11/01/github-c-api-handling-the-response-with-restsharp/
 
