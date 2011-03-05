@@ -62,9 +62,11 @@ p. When searching data for a matching element, the default XML deserializer will
 # Element with name matching lower-cased property name
 # Element with name matching camel-cased property name
 # (Special case, see below)
+# Element with underscores and dashes removed from name
 # Attribute with exact name match
 # Attribute with name matching lower-cased property name
 # Attribute with name matching camel-cased property name
+# Attribute with underscores and dashes removed from name
 
 p. There is one special case where the value of an element will be returned. Only an example can explain it.
 
