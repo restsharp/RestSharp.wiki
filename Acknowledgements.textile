@@ -28,3 +28,4 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Nic Strong":http://twitter.com/nicstrong
 * "Prabir Shrestha":http://twitter.com/prabirshrestha
 * "Luke Lowrey":http://twitter.com/lukencode
+* "Daniel Crenna":http://twitter.com/danielcrenna
