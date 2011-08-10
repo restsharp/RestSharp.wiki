@@ -13,12 +13,6 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 * [[Authenticators]]
 * [[ParameterTypes for RestRequest]]
 
-<h1>Releases</h1>
-
-* Release 100.0 "100 Continue" - January 4, 2011
-* Release 100.1 (So much for whole number releases) - January 5, 2011
-* Release "200 OK" - TBD
-
 <h1>Miscellany</h1>
 
 * [[Acknowledgements]]
