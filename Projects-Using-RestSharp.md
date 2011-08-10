@@ -1,6 +1,8 @@
 * [Twilio C#](https://github.com/twilio/twilio-csharp)
 * BoxNet
 * FoSharp
-* DroppedBoxx
+* [DropNet](http://dkdevelopment.net/what-im-doing/dropnet/)
 * [GiantBomb C#](http://github.com/kamranayub/GiantBomb-CSharp)
 * [Glucosurfer](http://wp7.apphab.com/glucosurfer-by-glucosurfer-org/)
+* [CodeTrack](http://dkdevelopment.net/2011/02/08/codetracksource-control-monitor-for-windows-phone-7/)
+* [Gigpig](http://gigpig.fm)
