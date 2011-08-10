@@ -1,5 +1,4 @@
 * [Twilio C#](https://github.com/twilio/twilio-csharp)
-* BoxNet
 * FoSharp
 * [DropNet](http://dkdevelopment.net/what-im-doing/dropnet/)
 * [GiantBomb C#](http://github.com/kamranayub/GiantBomb-CSharp)
