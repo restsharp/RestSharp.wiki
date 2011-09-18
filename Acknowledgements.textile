@@ -14,6 +14,7 @@ h2. Thank Yous
 
 The following people have helped shape RestSharp with their contributions and feedback: 
 
+* "Andrew Young":http://twitter.com/andrewdyoung
 * "Darrel Miller":http://twitter.com/darrelmiller
 * "J Wynia":http://twitter.com/jwynia
 * "Michael Stum":http://twitter.com/mstum
