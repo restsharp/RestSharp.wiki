@@ -6,4 +6,4 @@
 * [Gigpig](http://gigpig.fm)
 * [IndexTankDotNet](http://indextankdotnet.codeplex.com)
 * [Atlas](http://www.atlasanswer.com)
-* [SkyPoint Ecommerce](http://www.skypoint.com.au)
+* [Dreamworld Ecommerce](http://shop.dreamworld.com.au) - Backend Integration and Availability API
