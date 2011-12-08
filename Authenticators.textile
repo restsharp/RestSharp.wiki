@@ -3,7 +3,7 @@ p. RestSharp includes authenticators for basic HTTP (Authorization header), NTLM
 bc.. var client = new RestClient();
 client.Authenticator = new SuperAuthenticator(); // implements IAuthenticator
 
-p. The authenticator's Authenticate method is the very first thing called upon calling RestClient.Execute or RestClient.Execute\<T\>. The Authenticate method is passed the RestRequest currently being executed giving you access to  every part of the request data (headers, parameters, etc.)
+p. The authenticator's Authenticate method is the very first thing called upon calling RestClient.Execute or RestClient.Execute&lt;T&gt;. The Authenticate method is passed the RestRequest currently being executed giving you access to  every part of the request data (headers, parameters, etc.)
 
 h4. Using SimpleAuthenticator
 
