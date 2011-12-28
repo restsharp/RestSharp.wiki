@@ -12,6 +12,7 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 * [[Deserialization]]
 * [[Authenticators]]
 * [[ParameterTypes for RestRequest]]
+* [[Cookies]]
 
 <h1>Miscellany</h1>
 
