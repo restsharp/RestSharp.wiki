@@ -14,8 +14,11 @@ h2. Thank Yous
 
 The following people have helped shape RestSharp with their contributions and feedback: 
 
-* "Andrew Young":http://twitter.com/andrewdyoung
+* "Andrew Young":http://twitter.com/andrewdyoung (Core Contributor)
+* "Pete Johanson":http://twitter.com/petejohanson (Core Contributor)
+* "Phil Haack":http://twitter.com/haacked
 * "Darrel Miller":http://twitter.com/darrelmiller
+* "Daniel Crenna":http://twitter.com/danielcrenna
 * "J Wynia":http://twitter.com/jwynia
 * "Michael Stum":http://twitter.com/mstum
 * "Damian Karzon":http://dkdevelopment.net/ 
@@ -29,5 +32,4 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Nic Strong":http://twitter.com/nicstrong
 * "Prabir Shrestha":http://twitter.com/prabirshrestha
 * "Luke Lowrey":http://twitter.com/lukencode
-* "Daniel Crenna":http://twitter.com/danielcrenna
 * "Stuart Grassie":http://twitter.com/stugrassie
