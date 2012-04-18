@@ -164,9 +164,8 @@ p. The JsonSerializer supports the following JSON date styles by default. These 
 
 * ISO - @{"Value":"1910-09-25T09:30:25Z"}@
 * Javascript Date Objects - @{"Value":new Date(-1870352975000)}@
-* JSON.NET Default format - @"StartDate": "\/Date(1253862361000-0700)\/"@
 
-p. For the last two, the milliseconds are extracted and added to the Javascript epoch time and then adjusted for the time zone if specified.
+p. For JS date objects, the milliseconds are extracted and added to the Javascript epoch time and then adjusted for the time zone if specified.
 
 h3. Customizing
 
