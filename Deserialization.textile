@@ -138,7 +138,7 @@ p. If by chance both element structures existed in the same document at the rele
 
 h4. JsonDeserializer
 
-p. Handled by JSON.NET :)
+p. RestSharp supports both List<T> and Dictionary<string, T> when mapping to JSON arrays and dictionaries.
 
 h3. Date Handling
 
