@@ -1,5 +1,6 @@
 In no particular order:
 
+ * Make each commit atomic and exclusive; don't send pull requests for a laundry list of changes.
  * Tabs, not spaces. Bracket style doesn't matter.
  * Changes to XmlDeserializer or JsonDeserializer must be accompanied by a unit test covering the change.
  * No regions except for license header
