@@ -7,3 +7,4 @@
 * [IndexTankDotNet](http://indextankdotnet.codeplex.com)
 * [Atlas](http://www.atlasanswer.com)
 * [Dreamworld Ecommerce](http://shop.dreamworld.com.au) - Backend Integration and Availability API
+* [BugHerder](http://bugherder.codeplex.com)
