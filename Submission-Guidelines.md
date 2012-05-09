@@ -1,6 +1,7 @@
-In no particular order:
+Follow these guidelines, in no particular order, to improve your chances of having a pull request merged in.
 
- * Make each commit atomic and exclusive; don't send pull requests for a laundry list of changes.
+ * Make each pull request atomic and exclusive; don't send pull requests for a laundry list of changes.
+ * Even better, commit in small manageable chunks.
  * Tabs, not spaces. Bracket style doesn't matter.
  * Changes to XmlDeserializer or JsonDeserializer must be accompanied by a unit test covering the change.
  * No regions except for license header
