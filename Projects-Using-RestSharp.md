@@ -1,4 +1,5 @@
 * [Twilio C#](https://github.com/twilio/twilio-csharp)
+* [Streamio C#](https://github.com/streamio/streamio-cs)
 * [DropNet](http://dkdevelopment.net/what-im-doing/dropnet/)
 * [GiantBomb C#](http://github.com/kamranayub/GiantBomb-CSharp)
 * [Glucosurfer](http://wp7.apphab.com/glucosurfer-by-glucosurfer-org/)
