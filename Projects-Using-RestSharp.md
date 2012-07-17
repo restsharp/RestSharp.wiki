@@ -1,4 +1,5 @@
 * [Twilio C#](https://github.com/twilio/twilio-csharp)
+* [GitHub for Windows](http://windows.github.com/)
 * [Streamio C#](https://github.com/streamio/streamio-cs)
 * [DropNet](http://dkdevelopment.net/what-im-doing/dropnet/)
 * [GiantBomb C#](http://github.com/kamranayub/GiantBomb-CSharp)
