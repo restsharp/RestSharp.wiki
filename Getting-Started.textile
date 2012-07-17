@@ -8,7 +8,7 @@ client.Authenticator = new HttpBasicAuthenticator("username", "password");
 var request = new RestRequest();
 request.Resource = "statuses/friends_timeline.xml";
 
-RestResponse response = client.Execute(request);
+IRestResponse response = client.Execute(request);
 
 p. RestResponse all of the information returned from the remote server. You have access to the headers, content, HTTP status and more. *It is recommended that you use the generic version Execute<T> to automatically deserialize the response into .NET classes. See [[Recommended Usage]] for an example.*
 
