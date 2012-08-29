@@ -1,6 +1,6 @@
 p. RestSharp works best as the foundation for a proxy class for your API. Here are a couple examples from the <a href="http://github.com/twilio/twilio-csharp">Twilio</a> library.
 
-p. Create a class to contain your API proxy implementation with an Execute method for funneling all requests to the API. This allows you to set commonly-used parameters and other settings (like authentication) shared across requests. Because an account ID and secret key are required for every request you are required to pass those two values when creating a new instance of the proxy.
+p. Create a class to contain your API proxy implementation with an Execute method for funneling all requests to the API. This allows you to set commonly-used parameters and other settings (like authentication) shared across requests. Because an account ID and secret key are required for every request you are required to pass those two values when creating a new instance of the proxy. Note that exceptions from Execute are not thrown but are available in the ErrorException property.
 
 bc.. // TwilioApi.cs
 public class TwilioApi {
@@ -21,6 +21,11 @@ public class TwilioApi {
         client.Authenticator = new HttpBasicAuthenticator(_accountSid, _secretKey);
         request.AddParameter("AccountSid", _accountSid, ParameterType.UrlSegment); // used on every request
         var response = client.Execute<T>(request);
+
+        if (response.ErrorException != null)
+        {
+            throw response.ErrorException;
+        }
         return response.Data;
     }
 
