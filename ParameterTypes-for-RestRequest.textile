@@ -30,8 +30,8 @@ h3. UrlSegment
 
 Unlike GetOrPost, this ParameterType replaces placeholder values in the RequestUrl:
 
-<pre>var rq = new RestRequest("health/{entity}/status");
-rq.AddParameter("entity", "s2", ParameterType.UrlSegment);</pre>
+var rq = new RestRequest("health/{entity}/status");
+rq.AddParameter("entity", "s2", ParameterType.UrlSegment);
 
 When the request executes, RestSharp will try to match any {placeholder} with a parameter of that name (without the {}) and replace it with the value. So the above code results in "health/s2/status" being the Url.
 
