@@ -187,6 +187,4 @@ request.RequestFormat = RequestFormat.Xml;
 request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
 request.AddBody(person); // object serialized to XML using your custom serializer
 
-p. .
-
-"Authenticators &gt;&gt;": https://github.com/restsharp/RestSharp/wiki/Authenticators
+[<< Recommended Usage ](https://github.com/restsharp/RestSharp/wiki/Recommended-Usage)
