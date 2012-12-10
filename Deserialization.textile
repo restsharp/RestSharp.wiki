@@ -188,4 +188,6 @@ request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
 request.AddBody(person); // object serialized to XML using your custom serializer
 }
 
+
+p. test 
 "&lt;&lt; Recommended Usage ":https://github.com/restsharp/RestSharp/wiki/Recommended-Usage 
