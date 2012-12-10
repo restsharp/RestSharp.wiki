@@ -43,6 +43,4 @@ RequestBody only works on POST or PUT Requests, as only they actually send a bod
 
 If you have GetOrPost parameters as well, they will overwrite the RequestBody - RestSharp will not combine them but it will instead throw the RequestBody parameter away.
 
-"<< Authenticators":https://github.com/restsharp/RestSharp/wiki/Authenticators
-
-  |  "Cookies >>":https://github.com/restsharp/RestSharp/wiki/Cookies
+"&lt;&lt; Authenticators":https://github.com/restsharp/RestSharp/wiki/Authenticators  |  "Cookies >>":https://github.com/restsharp/RestSharp/wiki/Cookies 
