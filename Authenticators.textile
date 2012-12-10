@@ -20,3 +20,5 @@ client.Execute(request);
 p. The URL generated for this request would be @http://example.com/resource?username=foo&password=bar@
 
 p. Changing the above request to use a POST or PUT would send the values as encoded form values instead.
+
+[<< Deserialization ](https://github.com/restsharp/RestSharp/wiki/Deserialization)  |  [<< [<< ParameterTypes For RestRequest](https://github.com/restsharp/RestSharp/wiki/ParameterTypes-for-RestRequest)](https://github.com/restsharp/RestSharp/wiki/Deserialization)
