@@ -21,4 +21,4 @@ p. The URL generated for this request would be @http://example.com/resource?user
 
 p. Changing the above request to use a POST or PUT would send the values as encoded form values instead.
 
-"&lt;&lt; Deserialization:https://github.com/restsharp/RestSharp/wiki/Deserialization  |  "ParameterTypes For RestRequest &gt;&gt;":https://github.com/restsharp/RestSharp/wiki/ParameterTypes-for-RestRequest)](https://github.com/restsharp/RestSharp/wiki/Deserialization
+"&lt;&lt; Deserialization":https://github.com/restsharp/RestSharp/wiki/Deserialization  |  "ParameterTypes For RestRequest &gt;&gt;":https://github.com/restsharp/RestSharp/wiki/ParameterTypes-for-RestRequest)](https://github.com/restsharp/RestSharp/wiki/Deserialization
