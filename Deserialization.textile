@@ -182,13 +182,10 @@ h4. Overriding the default serializers
 
 p. When making requests with XML or JSON request bodies, you can specify your own implementation of ISerializer to use.
 
-bc.. var request = new RestRequest();
-     request.RequestFormat = RequestFormat.Xml;
-     request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
-     request.AddBody(person); // object serialized to XML using your custom serializer
+bc.. { var request = new RestRequest();
+request.RequestFormat = RequestFormat.Xml;
+request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
+request.AddBody(person); // object serialized to XML using your custom serializer
+}
 
-
-***
-
-
-[<< Recommended Usage ](https://github.com/restsharp/RestSharp/wiki/Recommended-Usage)
+"&lt;&lt; Recommended Usage ":https://github.com/restsharp/RestSharp/wiki/Recommended-Usage 
