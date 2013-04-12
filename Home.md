@@ -9,6 +9,7 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 
 * [[Getting Started]]
 * [[Recommended Usage]]
+* [[Other Usage Examples]]
 * [[Deserialization]]
 * [[Authenticators]]
 * [[ParameterTypes for RestRequest]]
