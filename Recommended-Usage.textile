@@ -2,7 +2,8 @@ p. RestSharp works best as the foundation for a proxy class for your API. Here a
 
 p. Create a class to contain your API proxy implementation with an Execute method for funneling all requests to the API. This allows you to set commonly-used parameters and other settings (like authentication) shared across requests. Because an account ID and secret key are required for every request you are required to pass those two values when creating a new instance of the proxy. Note that exceptions from Execute are not thrown but are available in the ErrorException property.
 
-bc.. // TwilioApi.cs
+```csharp
+// TwilioApi.cs
 public class TwilioApi {
     const string BaseUrl = "https://api.twilio.com/2008-08-01";
 
@@ -30,10 +31,12 @@ public class TwilioApi {
     }
 
 }
+```
 
 p. Next, define a class that maps to the data returned by the API and a method to query the API for the details of a specific Call resource.
 
-bc.. // Call.cs
+```csharp
+// Call.cs
 public class Call
 {
     public string Sid { get; set; }
@@ -62,6 +65,7 @@ public Call GetCall(string callSid) {
 
     return Execute<Call>(request);
 }
+```
 
 p. There's some magic here that RestSharp takes care of so you don't have to.
 
@@ -72,7 +76,8 @@ p. There's some magic here that RestSharp takes care of so you don't have to.
 
 p. You can also make POST (and PUT/DELETE/HEAD/OPTIONS) requests:
 
-bc.. // TwilioApi.cs, method of TwilioApi class
+```csharp
+// TwilioApi.cs, method of TwilioApi class
 public Call InitiateOutboundCall(CallOptions options) {
     Require.Argument("Caller", options.Caller);
     Require.Argument("Called", options.Called);
@@ -93,6 +98,7 @@ public Call InitiateOutboundCall(CallOptions options) {
 
     return Execute<Call>(request);
 }
+```
 
 p. This example also demonstrates RestSharp's lightweight validation helpers. These helpers allow you to verify before making the request that the values submitted are valid (shocker right?). Read more about Validation here.
 
