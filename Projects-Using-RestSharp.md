@@ -11,3 +11,5 @@
 * [Dreamworld Ecommerce](http://shop.dreamworld.com.au) - Backend Integration and Availability API
 * [BugHerder](http://bugherder.codeplex.com)
 * [Iron Foundry](http://github.com/IronFoundry/ironfoundry)
+* [CommandFusion guiDesigner](http://commandfusion.com/software/guidesigner) - Integration with CommandFusion website API
+* [CommandFusion System Commander](http://commandfusion.com/software/systemcommander) - Integration with GitHub API
