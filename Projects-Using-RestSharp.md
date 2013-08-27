@@ -14,3 +14,4 @@
 * [CommandFusion guiDesigner](http://commandfusion.com/software/guidesigner) - Integration with CommandFusion website API
 * [CommandFusion System Commander](http://commandfusion.com/software/systemcommander) - Integration with GitHub API
 * [PocketSharp](http://pocketsharp.frontendplay.com) - Integrates the Pocket API v3
+* [UptimeSharp](http://uptimesharp.frontendplay.com) - Wrapper for the UptimeRobot API
