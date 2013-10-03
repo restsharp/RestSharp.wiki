@@ -1,4 +1,4 @@
-RestShart is available for
+RestSharp is available for
 * Windows Phone
 * Xamarin.iOS
 * Xamarin.Android
