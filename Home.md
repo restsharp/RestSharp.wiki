@@ -14,6 +14,7 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 * [[Authenticators]]
 * [[ParameterTypes for RestRequest]]
 * [[Cookies]]
+* [[Cross Platform Support]]
 
 <h1>Miscellany</h1>
 
