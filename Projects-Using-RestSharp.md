@@ -1,7 +1,7 @@
 * [Twilio C#](https://github.com/twilio/twilio-csharp)
 * [GitHub for Windows](http://windows.github.com/)
 * [Streamio C#](https://github.com/streamio/streamio-cs)
-* [DropNet](http://dkdevelopment.net/what-im-doing/dropnet/)
+* [DropNet](http://dkdevelopment.net/what-im-doing/dropnet/) - Dropbox client for .NET
 * [GiantBomb C#](http://github.com/kamranayub/GiantBomb-CSharp)
 * [Glucosurfer](http://wp7.apphab.com/glucosurfer-by-glucosurfer-org/)
 * [CodeTrack](http://dkdevelopment.net/2011/02/08/codetracksource-control-monitor-for-windows-phone-7/)
