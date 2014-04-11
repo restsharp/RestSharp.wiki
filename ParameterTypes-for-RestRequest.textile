@@ -37,7 +37,9 @@ When the request executes, RestSharp will try to match any {placeholder} with a 
 
 h3. RequestBody
 
-If this parameter is set, it's value will be sent as the body of the request. The name of the Parameter is ignored, and so are additional RequestBody Parameters - only 1 is accepted.
+If this parameter is set, it's value will be sent as the body of the request. Only one RequestBody Parameter is accepted - the first one.
+
+The name of the parameter will be used as the Content-Type header for the request.
 
 RequestBody does not work on GET or HEAD Requests, as they do not actually send a body.
 
