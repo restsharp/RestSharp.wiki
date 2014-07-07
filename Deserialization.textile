@@ -8,7 +8,7 @@ p. RestSharp includes deserializers to process XML and JSON. Upon receiving a re
 
 p. The default deserializers attempt to remove the pain of having to parse XML or JSON. This is done by mapping to plain-ol' CLR objects. Your classes define how you want the returned data to be deserialized. Instead of traversing the data and searching for a matching property in your class, RestSharp uses your class as the starting point, looping through each publicly-accessible, writable property and searching for a corresponding element in the data returned.
 
-*NOTE: DataAnnotation/DataMember or other attributes are NOT supported by the default RestSharp Deserializers. In order to use those, you must implement and register your own IDeserializer that wraps a deserialization library compatible with those attributes.*
+*NOTE: DataAnnotation/DataMember are NOT supported by the default RestSharp Deserializers. In order to use those, you must implement and register your own IDeserializer that wraps a deserialization library compatible with those attributes.*
 
 For example, this XML would map to this class:
 
@@ -70,6 +70,13 @@ p. When searching data for a matching element, the default XML deserializer will
 # Attribute with name matching camel-cased property name
 # Attribute with underscores and dashes removed from name
 
+p. It is possible to use the @DeserializeAs@ attribute to change the name that will be searched in the property. This is useful if you want to name the property differently than its name in the XML.
+
+p. Example usage:
+
+bc. [DeserializeAs(Name = "forecast_information")]
+public ForecastInformation Forecast { get; set; }
+
 p. There is one special case where the value of an element will be returned. Only an example can explain it.
 
 p. If the XML returned is like this:
@@ -98,6 +105,13 @@ p. When searching data for a matching element, the default JSON deserializer wil
 # Lower-cased version of property name
 # Property name with underscores added (e.g. ProductId -> Product_Id)
 # Lower-cased version of "underscored" name (e.g. Product_id -> product_id)
+
+p. As for the XML deserializer, it is possible to change how a property is mapped to the JSON key by setting a @DeserializeAs@ attribute for the property.
+
+p. Example usage
+
+bc. [DeserializeAs(Name = "forecast_information")]
+public ForecastInformation Forecast { get; set; }
 
 h3. List/Dictionary Handling
 
