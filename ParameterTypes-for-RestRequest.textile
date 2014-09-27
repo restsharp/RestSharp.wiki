@@ -37,12 +37,16 @@ When the request executes, RestSharp will try to match any {placeholder} with a 
 
 h3. RequestBody
 
-If this parameter is set, it's value will be sent as the body of the request. Only one RequestBody Parameter is accepted - the first one.
+If this parameter is set, its value will be sent as the body of the request. Only one RequestBody Parameter is accepted - the first one.
 
 The name of the parameter will be used as the Content-Type header for the request.
 
 RequestBody does not work on GET or HEAD Requests, as they do not actually send a body.
 
 If you have GetOrPost parameters as well, they will overwrite the RequestBody - RestSharp will not combine them but it will instead throw the RequestBody parameter away.
+
+h3. QueryString
+
+This works like GetOrPost, except that it always appends the parameters to the Url in the form "url?name1=value1&name2=value2", regardless of the request method. 
 
 "&lt;&lt; Authenticators":https://github.com/restsharp/RestSharp/wiki/Authenticators  |  "Cookies &gt;&gt;":https://github.com/restsharp/RestSharp/wiki/Cookies 
