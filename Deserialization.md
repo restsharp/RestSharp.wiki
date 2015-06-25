@@ -1,4 +1,4 @@
-p. RestSharp includes deserializers to process XML and JSON. Upon receiving a response, RestClient chooses the correct deserializer to use based on the Content Type returned by the server. The defaults can be overridden (see Customization). The built-in content types supported are:
+RestSharp includes deserializers to process XML and JSON. Upon receiving a response, RestClient chooses the correct deserializer to use based on the Content Type returned by the server. The defaults can be overridden (see Customization). The built-in content types supported are:
 
 * application/json - JsonDeserializer
 * application/xml - XmlDeserializer
@@ -8,32 +8,32 @@ p. RestSharp includes deserializers to process XML and JSON. Upon receiving a re
 * *+xml - XmlDeserializer (content types using a Structured Suffix Syntax specifying XML)
 * @*@ - XmlDeserializer (all other content types not specified)
 
-p. The default deserializers attempt to remove the pain of having to parse XML or JSON. This is done by mapping to plain-ol' CLR objects. Your classes define how you want the returned data to be deserialized. Instead of traversing the data and searching for a matching property in your class, RestSharp uses your class as the starting point, looping through each publicly-accessible, writable property and searching for a corresponding element in the data returned.
+The default deserializers attempt to remove the pain of having to parse XML or JSON. This is done by mapping to plain-ol' CLR objects. Your classes define how you want the returned data to be deserialized. Instead of traversing the data and searching for a matching property in your class, RestSharp uses your class as the starting point, looping through each publicly-accessible, writable property and searching for a corresponding element in the data returned.
 
 *NOTE: DataAnnotation/DataMember are NOT supported by the default RestSharp Deserializers. In order to use those, you must implement and register your own IDeserializer that wraps a deserialization library compatible with those attributes.*
 
 For example, this XML would map to this class:
 
-bc.. <Person>
-    <Name>John</Name>
-    <Id>28</Id>
-</Person>
+    <Person>
+        <Name>John</Name>
+        <Id>28</Id>
+    </Person>
 
-bc.. public class Person {
-    public string Name { get; set; }
-    public int Id { get; set; }
-}
+    public class Person {
+        public string Name { get; set; }
+        public int Id { get; set; }
+    }
 
-p. Or this JSON would map to the same Person class:
+Or this JSON would map to the same Person class:
 
-bc.. {
-    "Name": "John",
-    "Id": 28
-}
+    {
+        "Name": "John",
+        "Id": 28
+    }
 
-h3. Supported Property Types
+###Supported Property Types
 
-h4. XmlDeserializer
+####XmlDeserializer
 
 * Primitives (int, short, long, etc)
 * Decimal 
@@ -44,164 +44,164 @@ h4. XmlDeserializer
 * Nested classes
 * Nullable versions of the above listed types
 
-h4. JsonDeserializer
+####JsonDeserializer
 
 * Primitives
 * Decimal 
 * DateTime
 * String
 * Guid
-* List&lt;T&gt;
+* List<T>
 * Dictionary<T1, T2>
 * Nested classes
 * Nullable versions of the above listed types
 
-h3. Name matching
+###Name matching
 
-h4. XmlDeserializer
+####XmlDeserializer
 
-p. When searching data for a matching element, the default XML deserializer will look for elements and attributes in the following order:
+When searching data for a matching element, the default XML deserializer will look for elements and attributes in the following order:
 
-# Element with exact name match
-# Element with name matching lower-cased property name
-# Element with name matching camel-cased property name
-# (Special case, see below)
-# Element with underscores and dashes removed from name
-# Attribute with exact name match
-# Attribute with name matching lower-cased property name
-# Attribute with name matching camel-cased property name
-# Attribute with underscores and dashes removed from name
+* Element with exact name match
+* Element with name matching lower-cased property name
+* Element with name matching camel-cased property name
+    * (Special case, see below)
+* Element with underscores and dashes removed from name
+* Attribute with exact name match
+* Attribute with name matching lower-cased property name
+* Attribute with name matching camel-cased property name
+* Attribute with underscores and dashes removed from name
 
-p. It is possible to use the @DeserializeAs@ attribute to change the name that will be searched in the property. This is useful if you want to name the property differently than its name in the XML.
+It is possible to use the @DeserializeAs@ attribute to change the name that will be searched in the property. This is useful if you want to name the property differently than its name in the XML.
 
-p. Example usage:
+Example usage:
 
-bc. [DeserializeAs(Name = "forecast_information")]
-public ForecastInformation Forecast { get; set; }
+    [DeserializeAs(Name = "forecast_information")]
+    public ForecastInformation Forecast { get; set; }
 
-p. There is one special case where the value of an element will be returned. Only an example can explain it.
+There is one special case where the value of an element will be returned. Only an example can explain it.
 
-p. If the XML returned is like this:
+If the XML returned is like this:
 
-bc. <Response>Hello world</Response>
+    <Response>Hello world</Response>
 
-p. There's no way to directly represent that in a C# class:
+There's no way to directly represent that in a C# class:
 
-bc.. public class Response {
-}
+    public class Response {
+    }
 
-p. You need something to hold the value of the Response element. In this case, add a property called Value and it will be populated:
+You need something to hold the value of the Response element. In this case, add a property called Value and it will be populated:
 
-bc.. public class Response {
-     public string Value { get; set; }
-}
+    public class Response {
+         public string Value { get; set; }
+    }
 
-p. This condition is checked for between searching for matching element names and matching attribute names.
+This condition is checked for between searching for matching element names and matching attribute names.
 
-h4. JsonDeserializer
+####JsonDeserializer
 
-p. When searching data for a matching element, the default JSON deserializer will look for elements in the following order:
+When searching data for a matching element, the default JSON deserializer will look for elements in the following order:
 
-# Exact name match
-# Camel-cased version of property name
-# Lower-cased version of property name
-# Property name with underscores added (e.g. ProductId -> Product_Id)
-# Lower-cased version of "underscored" name (e.g. Product_id -> product_id)
+* Exact name match
+* Camel-cased version of property name
+* Lower-cased version of property name
+* Property name with underscores added (e.g. ProductId -> Product_Id)
+* Lower-cased version of "underscored" name (e.g. Product_id -> product_id)
 
-p. As for the XML deserializer, it is possible to change how a property is mapped to the JSON key by setting a @DeserializeAs@ attribute for the property.
+As for the XML deserializer, it is possible to change how a property is mapped to the JSON key by setting a **DeserializeAs** attribute for the property.
 
-p. Example usage
+Example usage
 
-bc. [DeserializeAs(Name = "forecast_information")]
-public ForecastInformation Forecast { get; set; }
+    [DeserializeAs(Name = "forecast_information")]
+    public ForecastInformation Forecast { get; set; }
 
-h3. List/Dictionary Handling
+###List/Dictionary Handling
 
-h4. XmlDeserializer
+####XmlDeserializer
 
-p. Two different types of lists are handled: parentless (inline) and regular (nested). For instance, *both* of the following XML structures
+Two different types of lists are handled: parentless (inline) and regular (nested). For instance, *both* of the following XML structures
 
-bc.. <?xml version="1.0" encoding="utf-8" ?>
-<InlineListSample>
-	<image src="1.gif">value1</image>
-	<image src="2.gif">value2</image>
-	<image src="3.gif">value3</image>
-	<image src="4.gif">value4</image>
-</InlineListSample>
+    <?xml version="1.0" encoding="utf-8" ?>
+    <InlineListSample>
+        <image src="1.gif">value1</image>
+        <image src="2.gif">value2</image>
+        <image src="3.gif">value3</image>
+        <image src="4.gif">value4</image>
+    </InlineListSample>
 
-<?xml version="1.0" encoding="utf-8" ?>
-<NestedListSample>
-	<images>
-		<image src="1.gif">value1</image>
-		<image src="2.gif">value2</image>
-		<image src="3.gif">value3</image>
-		<image src="4.gif">value4</image>
-	</images>
-</NestedListSample>
+    <?xml version="1.0" encoding="utf-8" ?>
+    <NestedListSample>
+	    <images>
+		    <image src="1.gif">value1</image>
+		    <image src="2.gif">value2</image>
+		    <image src="3.gif">value3</image>
+		    <image src="4.gif">value4</image>
+	    </images>
+    </NestedListSample>
 
-p. Will map to the following C# schema:
+Will map to the following C# schema:
 
-bc.. 	public class ListSample
-	{
-		public List<Image> Images { get; set; }
-	}
+    public class ListSample
+    {
+        public List<Image> Images { get; set; }
+    }
+    
+    public class Image
+    {
+        public string Src { get; set; }
+        public string Value { get; set; }
+    }
 
-	public class Image
-	{
-		public string Src { get; set; }
-		public string Value { get; set; }
-	}
+If by chance both element structures existed in the same document at the relevant point in the hierarchy, parented/nested/regular lists take priority.
 
-p. If by chance both element structures existed in the same document at the relevant point in the hierarchy, parented/nested/regular lists take priority.
+####JsonDeserializer
 
-h4. JsonDeserializer
+RestSharp supports both List<T> and Dictionary<string, T> when mapping to JSON arrays and dictionaries.
 
-p. RestSharp supports both List<T> and Dictionary<string, T> when mapping to JSON arrays and dictionaries.
+###Date Handling
 
-h3. Date Handling
+####XmlDeserializer
 
-h4. XmlDeserializer
+* If RestRequest.DateFormat is specified the value is retrieved using DateTime.ParseExact using your specified format string.
 
-p. If RestRequest.DateFormat is specified the value is retrieved using DateTime.ParseExact using your specified format string.
+* If RestRequest.DateFormat is not specified, DateTime.Parse is used to evaluate the element value. If are dealing with a format that is not parsable with that method, change your property type to String and evaluate/process as need after retrieval.
 
-p. If RestRequest.DateFormat is not specified, DateTime.Parse is used to evaluate the element value. If are dealing with a format that is not parsable with that method, change your property type to String and evaluate/process as need after retrieval.
-
-h4. JsonDeserializer
+####JsonDeserializer
 
 p. If your request does not specify a date format via RestRequest.DataFormat RestSharp attempts to deserialize your DateTime property values using the following format strings (in this order, with InvariantCulture);
 
-# "u"
-# "s" 
-# "yyyy'-'MM'-'dd'T'HH':'mm':'ss'Z'"
-# "yyyy-MM-ddTHH:mm:ssZ"
-# "yyyy-MM-dd HH:mm:ssZ" 
-# "yyyy-MM-ddTHH:mm:ss" 
-# "yyyy-MM-ddTHH:mm:sszzzzzz"
+* "u"
+* "s" 
+* "yyyy'-'MM'-'dd'T'HH':'mm':'ss'Z'"
+* "yyyy-MM-ddTHH:mm:ssZ"
+* "yyyy-MM-dd HH:mm:ssZ" 
+* "yyyy-MM-ddTHH:mm:ss" 
+* "yyyy-MM-ddTHH:mm:sszzzzzz"
 
-p. The JsonSerializer supports the following JSON date styles by default. These are ignored if you specify RestRequest.DateFormat.
+The JsonSerializer supports the following JSON date styles by default. These are ignored if you specify RestRequest.DateFormat.
 
-* ISO - @{"Value":"1910-09-25T09:30:25Z"}@
-* Javascript Date Objects - @{"Value":new Date(-1870352975000)}@
+* ISO - **1910-09-25T09:30:25Z**
+* Javascript Date Objects - **new Date(-1870352975000)**
+* Unix Timestamps - **1435206458**
 
-p. For JS date objects, the milliseconds are extracted and added to the Javascript epoch time and then adjusted for the time zone if specified.
+For JS date objects, the milliseconds are extracted and added to the Javascript epoch time and then adjusted for the time zone if specified.
 
-h3. Customizing
+###Customizing
 
-h4. Overriding the default deserializers
+####Overriding the default deserializers
 
-p. You can write your own deserializers to handle content. The steps are as follows:
+You can write your own deserializers to handle content. The steps are as follows:
 
-# Create a class and implement IDeserializer
-# Register a handler and associated content type using RestClient.AddHandler(contentType, IDeserializer). If the content type is already registered, it will be overridden by your specified handler. You can remove all registered handlers by calling RestClient.ClearHandlers() or just one by calling RestClient.RemoveHandler(contentType).
+* Create a class and implement IDeserializer
+* Register a handler and associated content type using RestClient.AddHandler(contentType, IDeserializer). If the content type is already registered, it will be overridden by your specified handler. You can remove all registered handlers by calling RestClient.ClearHandlers() or just one by calling RestClient.RemoveHandler(contentType).
 
-h4. Overriding the default serializers
+####Overriding the default serializers
 
-p. When making requests with XML or JSON request bodies, you can specify your own implementation of ISerializer to use.
+When making requests with XML or JSON request bodies, you can specify your own implementation of ISerializer to use.
 
-bc.. var request = new RestRequest();
-request.RequestFormat = DataFormat.Xml;
-request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
-request.AddBody(person); // object serialized to XML using your custom serializer;
+    var request = new RestRequest();
+    request.RequestFormat = DataFormat.Xml;
+    request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
+    request.AddBody(person); // object serialized to XML using your custom serializer;
 
-p. &nbsp;
-"&lt;&lt; Recommended Usage":https://github.com/restsharp/RestSharp/wiki/Recommended-Usage  |  "Authenticators &gt;&gt;":https://github.com/restsharp/RestSharp/wiki/Authenticators
+[[&lt;&lt; Cross Platform Support|Cross Platform Support]] | [[Future Features Under Consideration &gt;&gt;|Future Features Under Consideration]]
