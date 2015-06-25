@@ -4,8 +4,8 @@ p. RestSharp includes deserializers to process XML and JSON. Upon receiving a re
 * application/xml - XmlDeserializer
 * text/json - JsonDeserializer
 * text/xml - XmlDeserializer
-* *+json - JsonDeserializer
-* *+xml - XmlDeserializer
+* *+json - JsonDeserializer (content types using a Structured Suffix Syntax specifying JSON)
+* *+xml - XmlDeserializer (content types using a Structured Suffix Syntax specifying XML)
 * @*@ - XmlDeserializer (all other content types not specified)
 
 p. The default deserializers attempt to remove the pain of having to parse XML or JSON. This is done by mapping to plain-ol' CLR objects. Your classes define how you want the returned data to be deserialized. Instead of traversing the data and searching for a matching property in your class, RestSharp uses your class as the starting point, looping through each publicly-accessible, writable property and searching for a corresponding element in the data returned.
