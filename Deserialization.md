@@ -204,4 +204,21 @@ When making requests with XML or JSON request bodies, you can specify your own i
     request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
     request.AddBody(person); // object serialized to XML using your custom serializer;
 
+####Overriding `JsonSerializationStrategy`
+
+When trying to support different casing strategies in C# and JSON (e. g. PascalCase in C# code and snake_case in JSON) you will run in trouble while serializing. Overriding `MapClrMemberNameToJsonFieldName` might help:
+
+    class SnakeJsonSerializerStrategy : PocoJsonSerializerStrategy
+    {
+        protected override string MapClrMemberNameToJsonFieldName(string clrPropertyName)
+        {
+            //PascalCase to snake_case
+            return string.Concat(clrPropertyName.Select((x, i) => i > 0 && char.IsUpper(x) ? "_" + char.ToLower(x).ToString() : x.ToString()));
+        }
+    }
+
+Then in code:
+
+    SimpleJson.CurrentJsonSerializerStrategy = new SnakeJsonSerializerStrategy();
+
 [[&lt;&lt; Cross Platform Support|Cross Platform Support]] | [[Future Features Under Consideration &gt;&gt;|Future Features Under Consideration]]
