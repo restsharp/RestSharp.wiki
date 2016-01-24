@@ -13,6 +13,6 @@
 * [Iron Foundry](http://github.com/IronFoundry/ironfoundry)
 * [CommandFusion guiDesigner](http://commandfusion.com/software/guidesigner) - Integration with CommandFusion website API
 * [CommandFusion System Commander](http://commandfusion.com/software/systemcommander) - Integration with GitHub API
-* [PocketSharp](http://pocketsharp.frontendplay.com) - Integrates the Pocket API v3
+* [PocketSharp](https://github.com/ceee/PocketSharp) - Integrates the Pocket API v3
 * [UptimeSharp](http://uptimesharp.frontendplay.com) - Wrapper for the UptimeRobot API
 * [SourceTree for Windows](http://sourcetreeapp.com/)
