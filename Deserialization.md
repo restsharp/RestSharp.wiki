@@ -12,24 +12,29 @@ The default deserializers attempt to remove the pain of having to parse XML or J
 
 *NOTE: DataAnnotation/DataMember are NOT supported by the default RestSharp Deserializers. In order to use those, you must implement and register your own IDeserializer that wraps a deserialization library compatible with those attributes.*
 
-For example, this XML would map to this class:
+For example, this XML and JSON...
 
-    <Person>
-        <Name>John</Name>
-        <Id>28</Id>
-    </Person>
+```xml
+<Person>
+    <Name>John</Name>
+    <Id>28</Id>
+</Person>
+```
+```csharp
+public class Person {
+    public string Name { get; set; }
+    public int Id { get; set; }
+}
+```
 
-    public class Person {
-        public string Name { get; set; }
-        public int Id { get; set; }
-    }
+...would map to the same Person class:
 
-Or this JSON would map to the same Person class:
-
-    {
-        "Name": "John",
-        "Id": 28
-    }
+```json
+{
+    "Name": "John",
+    "Id": 28
+}
+```
 
 ###Supported Property Types
 
@@ -76,25 +81,33 @@ It is possible to use the @DeserializeAs@ attribute to change the name that will
 
 Example usage:
 
-    [DeserializeAs(Name = "forecast_information")]
-    public ForecastInformation Forecast { get; set; }
+```csharp
+[DeserializeAs(Name = "forecast_information")]
+public ForecastInformation Forecast { get; set; }
+```
 
 There is one special case where the value of an element will be returned. Only an example can explain it.
 
 If the XML returned is like this:
 
-    <Response>Hello world</Response>
+```xml
+<Response>Hello world</Response>
+```
 
 There's no way to directly represent that in a C# class:
 
-    public class Response {
-    }
+```csharp
+public class Response {
+}
+```
 
 You need something to hold the value of the Response element. In this case, add a property called Value and it will be populated:
 
-    public class Response {
-         public string Value { get; set; }
-    }
+```csharp
+public class Response {
+     public string Value { get; set; }
+}
+```
 
 This condition is checked for between searching for matching element names and matching attribute names.
 
@@ -112,45 +125,51 @@ As for the XML deserializer, it is possible to change how a property is mapped t
 
 Example usage
 
-    [DeserializeAs(Name = "forecast_information")]
-    public ForecastInformation Forecast { get; set; }
+```csharp
+[DeserializeAs(Name = "forecast_information")]
+public ForecastInformation Forecast { get; set; }
+```
 
 ###List/Dictionary Handling
 
 ####XmlDeserializer
 
-Two different types of lists are handled: parentless (inline) and regular (nested). For instance, *both* of the following XML structures
+Two different types of lists are handled: parentless (inline) and regular (nested). For instance, *both* of the following XML structures...
 
-    <?xml version="1.0" encoding="utf-8" ?>
-    <InlineListSample>
-        <image src="1.gif">value1</image>
-        <image src="2.gif">value2</image>
-        <image src="3.gif">value3</image>
-        <image src="4.gif">value4</image>
-    </InlineListSample>
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<InlineListSample>
+    <image src="1.gif">value1</image>
+    <image src="2.gif">value2</image>
+    <image src="3.gif">value3</image>
+    <image src="4.gif">value4</image>
+</InlineListSample>
 
-    <?xml version="1.0" encoding="utf-8" ?>
-    <NestedListSample>
-	    <images>
-		    <image src="1.gif">value1</image>
-		    <image src="2.gif">value2</image>
-		    <image src="3.gif">value3</image>
-		    <image src="4.gif">value4</image>
-	    </images>
-    </NestedListSample>
+<?xml version="1.0" encoding="utf-8" ?>
+<NestedListSample>
+   <images>
+      <image src="1.gif">value1</image>
+      <image src="2.gif">value2</image>
+      <image src="3.gif">value3</image>
+      <image src="4.gif">value4</image>
+    </images>
+</NestedListSample>
+```
 
-Will map to the following C# schema:
+...will map to the following C# schema:
 
-    public class ListSample
-    {
-        public List<Image> Images { get; set; }
-    }
+```csharp
+public class ListSample
+{
+    public List<Image> Images { get; set; }
+}
     
-    public class Image
-    {
-        public string Src { get; set; }
-        public string Value { get; set; }
-    }
+public class Image
+{
+    public string Src { get; set; }
+    public string Value { get; set; }
+}
+```
 
 If by chance both element structures existed in the same document at the relevant point in the hierarchy, parented/nested/regular lists take priority.
 
@@ -168,7 +187,7 @@ RestSharp supports both List<T> and Dictionary<string, T> when mapping to JSON a
 
 ####JsonDeserializer
 
-p. If your request does not specify a date format via RestRequest.DataFormat RestSharp attempts to deserialize your DateTime property values using the following format strings (in this order, with InvariantCulture);
+If your request does not specify a date format via RestRequest.DataFormat RestSharp attempts to deserialize your DateTime property values using the following format strings (in this order, with InvariantCulture);
 
 * "u"
 * "s" 
@@ -199,26 +218,31 @@ You can write your own deserializers to handle content. The steps are as follows
 
 When making requests with XML or JSON request bodies, you can specify your own implementation of ISerializer to use.
 
-    var request = new RestRequest();
-    request.RequestFormat = DataFormat.Xml;
-    request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
-    request.AddBody(person); // object serialized to XML using your custom serializer;
+```csharp
+var request = new RestRequest();
+request.RequestFormat = DataFormat.Xml;
+request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
+request.AddBody(person); // object serialized to XML using your custom serializer;
+```
 
 ####Overriding `JsonSerializationStrategy`
 
 When trying to support different casing strategies in C# and JSON (e. g. PascalCase in C# code and snake_case in JSON) you will run in trouble while serializing. Overriding `MapClrMemberNameToJsonFieldName` might help:
 
-    class SnakeJsonSerializerStrategy : PocoJsonSerializerStrategy
+```csharp
+class SnakeJsonSerializerStrategy : PocoJsonSerializerStrategy
+{
+    protected override string MapClrMemberNameToJsonFieldName(string clrPropertyName)
     {
-        protected override string MapClrMemberNameToJsonFieldName(string clrPropertyName)
-        {
-            //PascalCase to snake_case
-            return string.Concat(clrPropertyName.Select((x, i) => i > 0 && char.IsUpper(x) ? "_" + char.ToLower(x).ToString() : x.ToString()));
-        }
+        //PascalCase to snake_case
+        return string.Concat(clrPropertyName.Select((x, i) => i > 0 && char.IsUpper(x) ? "_" + char.ToLower(x).ToString() : x.ToString()));
     }
+}
 
 Then in code:
 
-    SimpleJson.CurrentJsonSerializerStrategy = new SnakeJsonSerializerStrategy();
+```csharp
+SimpleJson.CurrentJsonSerializerStrategy = new SnakeJsonSerializerStrategy();
+```
 
 [[&lt;&lt; Cross Platform Support|Cross Platform Support]] | [[Future Features Under Consideration &gt;&gt;|Future Features Under Consideration]]
