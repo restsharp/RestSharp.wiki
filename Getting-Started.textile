@@ -1,7 +1,8 @@
 <h1>Basic Usage</h1>
 If you only have a small number of one-off requests to make to an API, you can use RestSharp like so:
 
-bc.. using RestSharp;
+```csharp
+using RestSharp;
 
 var client = new RestClient();
 client.BaseUrl = new Uri("http://twitter.com");
@@ -11,6 +12,7 @@ var request = new RestRequest();
 request.Resource = "statuses/friends_timeline.xml";
 
 IRestResponse response = client.Execute(request);
+```
 
 p. IRestResponse contains all of the information returned from the remote server. You have access to the headers, content, HTTP status and more. *It is recommended that you use the generic version Execute<T> to automatically deserialize the response into .NET classes. See [[Recommended Usage]] for an example.*
 
