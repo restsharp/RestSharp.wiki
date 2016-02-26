@@ -20,19 +20,19 @@ For example, this XML and JSON...
     <Id>28</Id>
 </Person>
 ```
-```csharp
-public class Person {
-    public string Name { get; set; }
-    public int Id { get; set; }
+```json
+{
+    "Name": "John",
+    "Id": 28
 }
 ```
 
 ...would map to the same Person class:
 
-```json
-{
-    "Name": "John",
-    "Id": 28
+```csharp
+public class Person {
+    public string Name { get; set; }
+    public int Id { get; set; }
 }
 ```
 
