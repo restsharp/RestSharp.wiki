@@ -238,6 +238,7 @@ class SnakeJsonSerializerStrategy : PocoJsonSerializerStrategy
         return string.Concat(clrPropertyName.Select((x, i) => i > 0 && char.IsUpper(x) ? "_" + char.ToLower(x).ToString() : x.ToString()));
     }
 }
+```
 
 Then in code:
 
