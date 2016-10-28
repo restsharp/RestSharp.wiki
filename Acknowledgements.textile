@@ -22,7 +22,7 @@ The following people have helped shape RestSharp with their contributions and fe
 * "Luke Lowrey":http://twitter.com/lukencode
 * "Stuart Grassie":http://twitter.com/stugrassie
 * "Luke Bakken":http://github.com/lukebakken
-
+* "Richard Byrd"
 
 
 h2. Source Code
