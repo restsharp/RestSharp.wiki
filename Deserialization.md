@@ -187,7 +187,7 @@ RestSharp supports both List<T> and Dictionary<string, T> when mapping to JSON a
 
 ####JsonDeserializer
 
-If your request does not specify a date format via RestRequest.DataFormat RestSharp attempts to deserialize your DateTime property values using the following format strings (in this order, with InvariantCulture);
+If your request does not specify a date format via RestRequest.DateFormat RestSharp attempts to deserialize your DateTime property values using the following format strings (in this order, with InvariantCulture);
 
 * "u"
 * "s" 
