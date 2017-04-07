@@ -36,9 +36,9 @@ public class Person {
 }
 ```
 
-###Supported Property Types
+### Supported Property Types
 
-####XmlDeserializer
+#### XmlDeserializer
 
 * Primitives (int, short, long, etc)
 * Decimal 
@@ -49,7 +49,7 @@ public class Person {
 * Nested classes
 * Nullable versions of the above listed types
 
-####JsonDeserializer
+#### JsonDeserializer
 
 * Primitives
 * Decimal 
@@ -61,9 +61,9 @@ public class Person {
 * Nested classes
 * Nullable versions of the above listed types
 
-###Name matching
+### Name matching
 
-####XmlDeserializer
+#### XmlDeserializer
 
 When searching data for a matching element, the default XML deserializer will look for elements and attributes in the following order:
 
@@ -111,7 +111,7 @@ public class Response {
 
 This condition is checked for between searching for matching element names and matching attribute names.
 
-####JsonDeserializer
+#### JsonDeserializer
 
 When searching data for a matching element, the default JSON deserializer will look for elements in the following order:
 
@@ -130,9 +130,9 @@ Example usage
 public ForecastInformation Forecast { get; set; }
 ```
 
-###List/Dictionary Handling
+### List/Dictionary Handling
 
-####XmlDeserializer
+#### XmlDeserializer
 
 Two different types of lists are handled: parentless (inline) and regular (nested). For instance, *both* of the following XML structures...
 
@@ -173,19 +173,19 @@ public class Image
 
 If by chance both element structures existed in the same document at the relevant point in the hierarchy, parented/nested/regular lists take priority.
 
-####JsonDeserializer
+#### JsonDeserializer
 
 RestSharp supports both List<T> and Dictionary<string, T> when mapping to JSON arrays and dictionaries.
 
-###Date Handling
+### Date Handling
 
-####XmlDeserializer
+#### XmlDeserializer
 
 * If RestRequest.DateFormat is specified the value is retrieved using DateTime.ParseExact using your specified format string.
 
 * If RestRequest.DateFormat is not specified, DateTime.Parse is used to evaluate the element value. If are dealing with a format that is not parsable with that method, change your property type to String and evaluate/process as need after retrieval.
 
-####JsonDeserializer
+#### JsonDeserializer
 
 If your request does not specify a date format via RestRequest.DateFormat RestSharp attempts to deserialize your DateTime property values using the following format strings (in this order, with InvariantCulture);
 
@@ -205,16 +205,16 @@ The JsonSerializer supports the following JSON date styles by default. These are
 
 For JS date objects, the milliseconds are extracted and added to the Javascript epoch time and then adjusted for the time zone if specified.
 
-###Customizing
+### Customizing
 
-####Overriding the default deserializers
+#### Overriding the default deserializers
 
 You can write your own deserializers to handle content. The steps are as follows:
 
 * Create a class and implement IDeserializer
 * Register a handler and associated content type using RestClient.AddHandler(contentType, IDeserializer). If the content type is already registered, it will be overridden by your specified handler. You can remove all registered handlers by calling RestClient.ClearHandlers() or just one by calling RestClient.RemoveHandler(contentType).
 
-####Overriding the default serializers
+#### Overriding the default serializers
 
 When making requests with XML or JSON request bodies, you can specify your own implementation of ISerializer to use.
 
@@ -225,7 +225,7 @@ request.XmlSerializer = new SuperXmlSerializer(); // implements ISerializer
 request.AddBody(person); // object serialized to XML using your custom serializer;
 ```
 
-####Overriding `JsonSerializationStrategy`
+#### Overriding `JsonSerializationStrategy`
 
 When trying to support different casing strategies in C# and JSON (e. g. PascalCase in C# code and snake_case in JSON) you will run in trouble while serializing. Overriding `MapClrMemberNameToJsonFieldName` might help:
 
