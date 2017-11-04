@@ -3,6 +3,7 @@ If you only have a small number of one-off requests to make to an API, you can u
 
 ```csharp
 using RestSharp;
+using RestSharp.Authenticators;
 
 var client = new RestClient();
 client.BaseUrl = new Uri("http://twitter.com");
