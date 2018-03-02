@@ -18,6 +18,5 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 
 <h1>Miscellany</h1>
 
-* [[Acknowledgements]]
 * [[RestSharp Blog Posts and Links]]
 * [[Projects Using RestSharp]]
