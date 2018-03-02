@@ -32,6 +32,4 @@ Some extension methods lifted from SubSonic (http://github.com/subsonic), which 
 
 CompressAttribute in IntegrationTests is lifted from The Grubbsian: http://www.thegrubbsian.com/2009/05/02/easy-compression-with-aspnet-mvc/
 
-MonoHttp Folder (HttpUtility, HttpEncoder, Helpers) taken from Mono, licensed under MIT.
-
 Byte array to string conversion with BOM handling code adapted by Ben Godfrey, from http://www.shrinkrays.net/code-snippets/csharp/an-extension-method-for-converting-a-byte-array-to-a-string.aspx which is licensed under MIT and used with permission.
