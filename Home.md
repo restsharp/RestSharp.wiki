@@ -20,5 +20,4 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 
 * [[Acknowledgements]]
 * [[RestSharp Blog Posts and Links]]
-* [[Future Features Under Consideration]]
 * [[Projects Using RestSharp]]
