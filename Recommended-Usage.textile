@@ -7,19 +7,16 @@ p. Create a class to contain your API proxy implementation with an Execute metho
 public class TwilioApi {
     const string BaseUrl = "https://api.twilio.com/2008-08-01";
 
-    readonly string _accountSid;
-    readonly string _secretKey;
+    readonly IRestClient _client;
 
-    public TwilioApi(string accountSid, string secretKey) {
-        _accountSid = accountSid;
-        _secretKey = secretKey;
+    public TwilioApi(string accountSid, string secretKey) 
+    {
+        _client = new RestClient(BaseUrl);
+        _client.Authenticator = new HttpBasicAuthenticator(accountSid, secretKey);
     }
 
     public T Execute<T>(RestRequest request) where T : new()
     {
-        var client = new RestClient();
-        client.BaseUrl = new System.Uri(BaseUrl);
-        client.Authenticator = new HttpBasicAuthenticator(_accountSid, _secretKey);
         request.AddParameter("AccountSid", _accountSid, ParameterType.UrlSegment); // used on every request
         var response = client.Execute<T>(request);
 
@@ -58,14 +55,14 @@ public class Call
 }
 
 // TwilioApi.cs, method of TwilioApi class
-public Call GetCall(string callSid) {
-    var request = new RestRequest();
-    request.Resource = "Accounts/{AccountSid}/Calls/{CallSid}";
+public Call GetCall(string callSid) 
+{
+    var request = new RestRequest("Accounts/{AccountSid}/Calls/{CallSid}");
     request.RootElement = "Call";
 
     request.AddParameter("CallSid", callSid, ParameterType.UrlSegment);
 
-    return Execute<Call>(request);
+    return Get<Call>(request);
 }
 ```
 
@@ -73,7 +70,7 @@ p. There's some magic here that RestSharp takes care of so you don't have to.
 
 # The API returns XML, which is automatically detected and deserialized to the Call object using the default XmlDeserializer.
 # By default a RestRequest is made via a GET HTTP request. You can change this by setting the Method property of RestRequest or specifying the method in the constructor when creating an instance (covered below)
-# Parameters of type UrlSegment have their values injected into the URL based on a matching token name existing in the Resource property value. AccountSid is set in TwilioApi.Execute because it is common to every request.
+# Parameters of type UrlSegment have their values injected into the URL based on a matching token name existing in the Resource property value. `AccountSid` is set in `TwilioApi.Execute` because it is common to every request.
 # We specify the name of the root element to start deserializing from. In this case, the XML returned is @<Response><Call>...</Call></Response>@ and since the Response element itself does not contain any information relevant to our model, we start the deserializing one step down the tree.
 
 p. You can also make POST (and PUT/DELETE/HEAD/OPTIONS) requests:
