@@ -5,14 +5,12 @@ If you only have a small number of one-off requests to make to an API, you can u
 using RestSharp;
 using RestSharp.Authenticators;
 
-var client = new RestClient();
-client.BaseUrl = new Uri("http://twitter.com");
+var client = new RestClient("https://api.twitter.com/1.1", DataFormat.Json);
 client.Authenticator = new HttpBasicAuthenticator("username", "password");
 
-var request = new RestRequest();
-request.Resource = "statuses/friends_timeline.xml";
+var request = new RestRequest("statuses/home_timeline.json");
 
-IRestResponse response = client.Execute(request);
+var response = client.Get(request);
 ```
 
 p. IRestResponse contains all of the information returned from the remote server. You have access to the headers, content, HTTP status and more. *It is recommended that you use the generic version Execute<T> to automatically deserialize the response into .NET classes. See [[Recommended Usage]] for an example.*
