@@ -1,4 +1,4 @@
-"Marcus Kimpenhaus":http://twitter.com/kimpenhaus = "From RestSharp to Wcf and back [with Dictionaries]":http://blog.marcus-kimpenhaus.de/2010/11/09/from-restsharp-to-wcf-and-back-with-dictionaries/
+"Marcus Kimpenhaus":http://twitter.com/kimpenhaus - "From RestSharp to Wcf and back [with Dictionaries]":http://blog.marcus-kimpenhaus.de/2010/11/09/from-restsharp-to-wcf-and-back-with-dictionaries/
 
 "Stu Grassie":http://twitter.com/stugrassie - "Github C# API: Handling the response with RestSharp":http://temporalcohesion.co.uk/2010/11/01/github-c-api-handling-the-response-with-restsharp/
 
