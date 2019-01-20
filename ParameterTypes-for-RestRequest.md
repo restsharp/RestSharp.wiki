@@ -55,4 +55,4 @@ It is recommended to use `AddJsonBody` or `AddXmlBody` methods instead of `AddPa
 
 This works like `GetOrPost`, except that it always appends the parameters to the url in the form `url?name1=value1&name2=value2`, regardless of the request method. 
 
-&lt;&lt; Authenticators":https://github.com/restsharp/RestSharp/wiki/Authenticators | "Cookies &gt;&gt;":https://github.com/restsharp/RestSharp/wiki/Cookies
+s
