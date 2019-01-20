@@ -10,7 +10,7 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 * [[Getting Started]]
 * [[Recommended Usage]]
 * [[Other Usage Examples]]
-* [[Deserialization]]
+* [[Serialization]]
 * [[Authenticators]]
 * [[ParameterTypes for RestRequest]]
 * [[Cookies]]
@@ -19,4 +19,3 @@ Follow the [[Submission Guidelines]] to significantly enhance the likelihood you
 <h1>Miscellany</h1>
 
 * [[RestSharp Blog Posts and Links]]
-* [[Projects Using RestSharp]]
