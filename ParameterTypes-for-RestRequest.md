@@ -54,5 +54,3 @@ It is recommended to use `AddJsonBody` or `AddXmlBody` methods instead of `AddPa
 ### `QueryString`
 
 This works like `GetOrPost`, except that it always appends the parameters to the url in the form `url?name1=value1&name2=value2`, regardless of the request method. 
-
-s
