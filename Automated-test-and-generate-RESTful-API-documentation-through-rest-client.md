@@ -1,1 +1,0 @@
-## [rest-client](https://github.com/wisdomtool/rest-client/wiki)<br/><br/>
