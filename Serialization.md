@@ -31,7 +31,7 @@ client.UseDotNetXmlSerializer();
 
 # Serialization and deserialization
 
-RestSharp includes deserializers to process XML and JSON. Upon receiving a response, RestClient chooses the correct deserializer to use based on the Content Type returned by the server. The defaults can be overridden (see Customization). The built-in content types supported are:
+RestSharp includes deserializers to process XML and JSON. Upon receiving a response, RestClient chooses the correct deserializer to use based on the `Content-Type` returned by the server. The defaults can be overridden by adding a new handler using `AddHandler`, adding a different serializer (see above) or overriding the content type before deserialization is called using `OnBeforeDeserialization`. The built-in content types supported are:
 
 * application/json - JsonDeserializer
 * application/xml - XmlDeserializer
