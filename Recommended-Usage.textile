@@ -10,16 +10,19 @@ public class TwilioApi
 
     readonly IRestClient _client;
 
+    string _accountSid;
+
     public TwilioApi(string accountSid, string secretKey) 
     {
         _client = new RestClient(BaseUrl);
         _client.Authenticator = new HttpBasicAuthenticator(accountSid, secretKey);
+        _accountSid = accountSid;
     }
 
     public T Execute<T>(RestRequest request) where T : new()
     {
         request.AddParameter("AccountSid", _accountSid, ParameterType.UrlSegment); // used on every request
-        var response = client.Execute<T>(request);
+        var response = _client.Execute<T>(request);
 
         if (response.ErrorException != null)
         {
