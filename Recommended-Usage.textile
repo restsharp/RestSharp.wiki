@@ -36,7 +36,7 @@ public class TwilioApi
 }
 ```
 
-p. Next, define a class that maps to the data returned by the API and a method to query the API for the details of a specific Call resource.
+p. Next, define a class that maps to the data returned by the API.
 
 ```csharp
 // Call.cs
@@ -57,8 +57,12 @@ public class Call
     public decimal Price { get; set; }
     public int Flags { get; set; }
 }
+```
 
-// TwilioApi.cs, method of TwilioApi class
+p. Then add a method to query the API for the details of a specific Call resource.
+
+```csharp
+// TwilioApi.cs, GetCall method of TwilioApi class
 public Call GetCall(string callSid) 
 {
     var request = new RestRequest("Accounts/{AccountSid}/Calls/{CallSid}");
