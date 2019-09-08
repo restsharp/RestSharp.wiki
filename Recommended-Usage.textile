@@ -27,7 +27,7 @@ public class TwilioApi
         if (response.ErrorException != null)
         {
             const string message = "Error retrieving response.  Check inner details for more info.";
-            var twilioException = new ApplicationException(message, response.ErrorException);
+            var twilioException = new Exception(message, response.ErrorException);
             throw twilioException;
         }
         return response.Data;
