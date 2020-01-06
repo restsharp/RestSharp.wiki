@@ -5,6 +5,6 @@ Follow these guidelines, in no particular order, to improve your chances of havi
  * Tabs, not spaces. Bracket style doesn't matter.
  * Changes to XmlDeserializer or JsonDeserializer must be accompanied by a unit test covering the change.
  * No regions except for license header
- * Code must build for .NET 3.5 Client Profile, Silverlight 4 and Windows Phone 7
+ * Code must build for .NET Standard 2.0 and .NET Framework 4.5.2
  * If you didn't write the code you must provide a reference to where you obtained it and preferably the license. 
  * Use autocrlf=true `git config --global core.autocrlf true` http://help.github.com/dealing-with-lineendings/
