@@ -1,1 +1,0 @@
-********es activo y y bueno que ********
